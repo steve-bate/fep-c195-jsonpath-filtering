@@ -1,7 +1,7 @@
 ---
 slug: "c195"
 type: implementation
-authors: Steve Bate <svc-fep@stevebate.net>
+authors: Steve Bate <fep@stevebate.net>
 status: DRAFT
 discussionsTo: https://github.com/steve-bate/fep-c195-jsonpath-filtering/issues
 ---
